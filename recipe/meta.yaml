@@ -3,7 +3,7 @@
 
 package:
   name: r-nleqslv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: nleqslv_{{ version }}.tar.gz
@@ -13,7 +13,7 @@ source:
   sha256: 6f29ad65049338006a52e457dbbeba529813b6dd952c4d774ef8b9c42193ef75
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
