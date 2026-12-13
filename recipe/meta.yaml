@@ -1,4 +1,4 @@
-{% set version = "3.3.7" %}
+{% set version = "3.4.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -10,7 +10,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/nleqslv_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/nleqslv/nleqslv_{{ version }}.tar.gz
-  sha256: 6f29ad65049338006a52e457dbbeba529813b6dd952c4d774ef8b9c42193ef75
+  sha256: f91dea4245a0220a4278051219969272e7feced81c3db65f93e41a7dbd7483b0
 
 build:
   number: 0
